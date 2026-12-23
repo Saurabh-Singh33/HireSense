@@ -1,0 +1,20 @@
+{
+  "name": "hiresense",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered resume analysis platform",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --names client,server,ml --prefix-colors cyan,green,magenta \"npm:dev:client\" \"npm:dev:server\" \"npm:dev:ml\"",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev:ml": "node scripts/start-ml.js",
+    "install:all": "npm install && npm --prefix client install && npm --prefix server install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
