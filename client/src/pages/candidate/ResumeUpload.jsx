@@ -80,9 +80,11 @@ export default function ResumeUpload() {
           {error && <div className="mt-5 flex items-start gap-2 rounded-lg bg-[#f4e9e6] px-4 py-3 text-sm text-[#92584b]"><AlertCircle size={17} className="mt-0.5 shrink-0" />{error}</div>}
           {notice && <div className="mt-5 flex items-start gap-2 rounded-lg bg-[#eef1eb] px-4 py-3 text-sm text-[#596c50]"><CheckCircle2 size={17} className="mt-0.5 shrink-0" />{notice}</div>}
           <div className="mt-5 flex flex-wrap gap-3">
+            <p className="w-full text-xs font-semibold text-[#77776e]">Step 2: Upload the selected PDF</p>
             <button type="button" onClick={handleUpload} disabled={!file || uploading} className="rounded-md bg-[#75866a] px-4 py-2.5 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-50">
-              {uploading ? "Processing…" : "Upload resume"}
+              {uploading ? "Uploading and processing…" : "Upload selected PDF"}
             </button>
+            {!file && !uploading && <p className="self-center text-xs text-[#8d8c82]">Choose or drop a PDF above to continue.</p>}
             {notice && <button type="button" onClick={() => navigate("/candidate/resumes")} className="rounded-md border border-[#dfe4da] px-4 py-2.5 text-sm font-semibold text-[#596c50]">View resumes</button>}
           </div>
         </div>

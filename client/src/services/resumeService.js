@@ -6,8 +6,7 @@ const resumeService = {
     formData.append("resume", file);
     const response = await apiClient.post("/resumes/upload", formData, {
       timeout: 70000,
-      onUploadProgress,
-      headers: { "Content-Type": "multipart/form-data" }
+      onUploadProgress
     });
     return response.data.data.resume;
   },

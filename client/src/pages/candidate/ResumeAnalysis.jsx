@@ -1,5 +1,6 @@
 import { AlertCircle, BriefcaseBusiness, CheckCircle2 } from "lucide-react";
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import DashboardLayout from "../../components/layout/DashboardLayout.jsx";
 import matchingService from "../../services/matchingService.js";
 import resumeService from "../../services/resumeService.js";
@@ -12,11 +13,14 @@ export default function ResumeAnalysis() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [history, setHistory] = useState([]);
+  const [loadingResumes, setLoadingResumes] = useState(true);
+  const [resumeLoadError, setResumeLoadError] = useState("");
 
   useEffect(() => {
     resumeService.list()
       .then((items) => setResumes(items.filter((item) => item.processingStatus === "completed")))
-      .catch((loadError) => setError(loadError.response?.data?.message || "Resumes could not be loaded."));
+      .catch((loadError) => setResumeLoadError(loadError.response?.data?.message || "Resumes could not be loaded."))
+      .finally(() => setLoadingResumes(false));
     matchingService.history()
       .then(setHistory)
       .catch(() => {});
@@ -52,10 +56,18 @@ export default function ResumeAnalysis() {
         <section className="space-y-5 rounded-xl border border-[#e8e6df] bg-white p-5">
           <label className="block">
             <span className="text-xs font-semibold text-[#77776e]">Completed resume</span>
-            <select value={resumeId} onChange={(event) => setResumeId(event.target.value)} className="mt-2 w-full rounded-md border border-[#dfe4da] bg-white px-3 py-2.5 text-sm">
-              <option value="">Select a resume</option>
+            <select value={resumeId} onChange={(event) => setResumeId(event.target.value)} disabled={loadingResumes || resumes.length === 0} className="mt-2 w-full rounded-md border border-[#dfe4da] bg-white px-3 py-2.5 text-sm disabled:bg-[#f8f7f3]">
+              <option value="">{loadingResumes ? "Loading resumes…" : resumes.length ? "Select a resume" : "No completed resumes"}</option>
               {resumes.map((resume) => <option key={resume.id} value={resume.id}>{resume.originalFilename}</option>)}
             </select>
+            {resumeLoadError ? (
+              <p className="mt-2 text-xs text-[#a43f35]">{resumeLoadError}</p>
+            ) : !loadingResumes && resumes.length === 0 ? (
+              <p className="mt-2 text-xs leading-5 text-[#77776e]">
+                Only successfully processed PDFs can be analyzed.{" "}
+                <Link to="/candidate/resumes/upload" className="font-semibold text-[#596c50] hover:underline">Upload a resume</Link>
+              </p>
+            ) : null}
           </label>
           <label className="block">
             <span className="text-xs font-semibold text-[#77776e]">Job description</span>

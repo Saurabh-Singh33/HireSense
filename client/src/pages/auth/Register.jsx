@@ -89,8 +89,8 @@ export default function Register() {
   }
 
   return (
-    <AuthLayout eyebrow="A considered start" title="Create your account" description="A few details are all it takes to get started.">
-      <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+    <AuthLayout eyebrow="A considered start" title="Create your account" description="A few details are all it takes to get started." compact>
+      <form onSubmit={handleSubmit} className="space-y-2.5" noValidate>
         <InlineAlert>{formError}</InlineAlert>
         <FormField
           id="name"
@@ -137,8 +137,8 @@ export default function Register() {
           ))}
         </div>
         <fieldset role="radiogroup" aria-label="Account role">
-          <legend className="mb-2 text-sm font-medium text-[#35362f]">I am joining as a</legend>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <legend className="mb-1.5 text-sm font-medium text-[#35362f]">I am joining as a</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
             {roleOptions.map(({ id, title, description, Icon }) => {
               const selected = values.role === id;
               return (
@@ -148,7 +148,7 @@ export default function Register() {
                   role="radio"
                   aria-checked={selected}
                   onClick={() => setValues((current) => ({ ...current, role: id }))}
-                  className={`flex min-h-[76px] items-start gap-3 rounded-lg border p-3 text-left transition-colors ${
+                  className={`flex min-h-[64px] items-start gap-3 rounded-lg border p-2.5 text-left transition-colors ${
                     selected ? "border-[#75866a] bg-[#f1f3ee]" : "border-[#e8e6df] bg-white hover:border-[#c9c8be]"
                   }`}
                 >
@@ -178,7 +178,7 @@ export default function Register() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="flex h-12 w-full items-center justify-center rounded-lg bg-[#75866a] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#65765a] disabled:cursor-wait disabled:opacity-65"
+          className="flex h-11 w-full items-center justify-center rounded-lg bg-[#75866a] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#65765a] disabled:cursor-wait disabled:opacity-65"
         >
           {isSubmitting ? "Creating your account…" : "Create account"}
         </button>

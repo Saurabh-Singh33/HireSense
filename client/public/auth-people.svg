@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-label="Two people reviewing a hiring profile">
+  <rect width="520" height="300" rx="24" fill="#f7f8f3"/>
+  <circle cx="428" cy="58" r="38" fill="#dfe6d8"/>
+  <circle cx="428" cy="58" r="20" fill="#f7f8f3"/>
+  <path d="M52 252C112 216 160 224 205 252" fill="none" stroke="#ccd6c5" stroke-width="2"/>
+  <path d="M326 252C366 218 416 218 470 252" fill="none" stroke="#ccd6c5" stroke-width="2"/>
+
+  <rect x="62" y="70" width="214" height="166" rx="16" fill="#ffffff" stroke="#dfe4d9"/>
+  <circle cx="112" cy="118" r="28" fill="#dde7d4"/>
+  <path d="M94 118c0-18 9-29 18-29s18 11 18 29c-4-8-10-13-18-13s-14 5-18 13Z" fill="#75866a"/>
+  <circle cx="112" cy="112" r="10" fill="#f7f8f3"/>
+  <path d="M76 181c8-25 25-38 36-38s28 13 36 38v22H76Z" fill="#75866a"/>
+  <rect x="154" y="98" width="88" height="8" rx="4" fill="#cfd6c8"/>
+  <rect x="154" y="118" width="68" height="6" rx="3" fill="#e1e4dc"/>
+  <rect x="154" y="138" width="96" height="6" rx="3" fill="#e1e4dc"/>
+  <rect x="154" y="158" width="78" height="6" rx="3" fill="#e1e4dc"/>
+  <rect x="154" y="178" width="54" height="22" rx="11" fill="#edf1e8"/>
+
+  <circle cx="362" cy="154" r="58" fill="#dce5d5"/>
+  <circle cx="362" cy="140" r="22" fill="#f7f8f3"/>
+  <path d="M336 140c2-22 12-35 26-35s24 13 26 35c-7-10-16-15-26-15s-19 5-26 15Z" fill="#7a8a70"/>
+  <path d="M311 226c5-42 25-64 51-64s46 22 51 64Z" fill="#7a8a70"/>
+  <path d="M348 186h28l10 40h-48Z" fill="#f7f8f3"/>
+  <circle cx="452" cy="176" r="12" fill="#75866a"/>
+  <path d="M452 164v24M440 176h24" stroke="#f7f8f3" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M276 136c18 0 30 11 30 30" fill="none" stroke="#9da994" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 8"/>
+  <path d="M306 166l-8-8m8 8l-10 5" fill="none" stroke="#9da994" stroke-width="3" stroke-linecap="round"/>
+</svg>
