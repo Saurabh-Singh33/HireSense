@@ -1,7 +1,7 @@
 export function notFoundHandler(req, res) {
   res.status(404).json({
     status: "error",
-    message: `Route not found: ${req.method} ${req.originalUrl}`
+    message: "Route not found."
   });
 }
 
@@ -15,6 +15,7 @@ export function errorHandler(error, _req, res, _next) {
             : error.statusCode === 413 || error.status === 413 ? 413
               : error.statusCode === 422 ? 422
                 : error.statusCode === 502 ? 502
+                  : error.statusCode === 503 ? 503
                   : 500;
 
   if (statusCode === 500) {

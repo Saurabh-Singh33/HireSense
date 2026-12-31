@@ -17,8 +17,18 @@ const loginLimiter = rateLimit({
     message: "Too many sign-in attempts. Please try again in 15 minutes."
   }
 });
+const registrationLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 5,
+  standardHeaders: "draft-8",
+  legacyHeaders: false,
+  message: {
+    status: "error",
+    message: "Too many account creation attempts. Please try again later."
+  }
+});
 
-authRoutes.post("/register", validateRequest(registerSchema), register);
+authRoutes.post("/register", registrationLimiter, validateRequest(registerSchema), register);
 authRoutes.post("/login", loginLimiter, validateRequest(loginSchema), login);
 authRoutes.post("/logout", logout);
 authRoutes.get("/me", requireAuth, currentUser);

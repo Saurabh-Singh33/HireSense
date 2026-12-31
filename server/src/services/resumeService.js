@@ -1,7 +1,8 @@
 import mongoose from "mongoose";
 import Resume from "../models/Resume.js";
 import { fileStorageService } from "./fileStorageService.js";
-import { extractResumePdf } from "./pdfExtractionService.js";
+import { extractResumeFile } from "./pdfExtractionService.js";
+import { getResumeFileType } from "../utils/resumeFile.js";
 
 export function publicResume(resume) {
   return {
@@ -26,6 +27,8 @@ function appError(message, statusCode) {
 }
 
 export async function uploadResumeForUser({ userId, file }) {
+  const fileType = getResumeFileType(file.originalname);
+  if (!fileType) throw appError("Only PDF, PNG, JPG, or JPEG resume files are accepted.", 400);
   const stored = await fileStorageService.save({
     buffer: file.buffer,
     originalFilename: file.originalname
@@ -38,14 +41,14 @@ export async function uploadResumeForUser({ userId, file }) {
       originalFilename: file.originalname,
       storedFilename: stored.storedFilename,
       fileSize: file.size,
-      mimeType: "application/pdf",
+      mimeType: fileType.mimeType,
       storageKey: stored.storageKey,
       processingStatus: "processing"
     });
 
-    const extracted = await extractResumePdf(file.buffer, file.originalname);
+    const extracted = await extractResumeFile(file.buffer, file.originalname, fileType.mimeType);
     if (!extracted?.extractedText || extracted.extractedText.trim().length === 0) {
-      throw appError("No readable text was found. Scanned or image-only PDFs are not supported in this phase.", 422);
+      throw appError("No readable resume text was found. Try a clearer image or a text-based PDF.", 422);
     }
 
     resume.extractedText = extracted.extractedText;
@@ -55,19 +58,27 @@ export async function uploadResumeForUser({ userId, file }) {
     resume.processingError = null;
     await resume.save();
   } catch (error) {
+    const upstreamStatus = error.response?.status;
+    const upstreamMessage = error.response?.data?.detail?.message
+      || error.response?.data?.message
+      || error.message;
     if (resume) {
       resume.processingStatus = "failed";
-      resume.processingError = error.response?.data?.detail?.message
-        || error.response?.data?.message
-        || error.message
-        || "Resume processing failed.";
+      resume.processingError = upstreamMessage || "Resume processing failed.";
       await resume.save();
     } else {
-      await fileStorageService.delete(stored.storageKey).catch(() => {});
+      try {
+        await fileStorageService.delete(stored.storageKey);
+      } catch (cleanupError) {
+        console.error("Could not remove a resume file after upload initialization failed.", cleanupError);
+      }
     }
 
     if (error.statusCode === 422) {
       throw error;
+    }
+    if ([400, 422, 503].includes(upstreamStatus)) {
+      throw appError(upstreamMessage, upstreamStatus);
     }
     throw appError("The resume was saved, but text extraction failed. You can retry by uploading it again.", 502);
   }
@@ -113,10 +124,14 @@ export async function deleteResumeForUser({ resumeId, userId }) {
   try {
     await Resume.deleteOne({ _id: resume._id, userId });
   } catch (error) {
-    await Resume.updateOne(
-      { _id: resume._id, userId },
-      { $set: { processingError: "The resume record could not be deleted after file removal." } }
-    ).catch(() => {});
+    try {
+      await Resume.updateOne(
+        { _id: resume._id, userId },
+        { $set: { processingError: "The resume record could not be deleted after file removal." } }
+      );
+    } catch (cleanupError) {
+      console.error("Could not record a resume deletion inconsistency.", cleanupError);
+    }
     throw appError("The resume record could not be deleted after the file was removed.", 500);
   }
 

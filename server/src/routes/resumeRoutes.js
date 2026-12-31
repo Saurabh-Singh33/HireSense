@@ -9,7 +9,7 @@ import {
 } from "../controllers/resumeController.js";
 import { requireAuth } from "../middleware/authMiddleware.js";
 import { requireRole } from "../middleware/roleMiddleware.js";
-import { uploadResume as uploadResumeMiddleware, validatePdfSignature } from "../middleware/uploadMiddleware.js";
+import { uploadResume as uploadResumeMiddleware, validateResumeFile } from "../middleware/uploadMiddleware.js";
 
 const resumeRoutes = Router();
 const uploadLimiter = rateLimit({
@@ -21,7 +21,7 @@ const uploadLimiter = rateLimit({
 });
 
 resumeRoutes.use(requireAuth, requireRole("candidate"));
-resumeRoutes.post("/upload", uploadLimiter, uploadResumeMiddleware, validatePdfSignature, uploadResume);
+resumeRoutes.post("/upload", uploadLimiter, uploadResumeMiddleware, validateResumeFile, uploadResume);
 resumeRoutes.get("/", listResumes);
 resumeRoutes.get("/:id", getResume);
 resumeRoutes.get("/:id/text", getResumeText);

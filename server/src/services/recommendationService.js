@@ -3,6 +3,7 @@ import mongoose from "mongoose";
 import Job from "../models/Job.js";
 import Resume from "../models/Resume.js";
 import CandidatePreference from "../models/CandidatePreference.js";
+import { availableJobFilter } from "../utils/jobAvailability.js";
 
 const CACHE = new Map();
 const CACHE_TTL_MS = 10 * 60 * 1000;
@@ -27,10 +28,7 @@ export async function getRecommendations({ userId, resumeId, refresh }) {
   if (!resume) throw appError("A completed resume is required for recommendations.", 404);
   if (!resume.extractedText?.trim()) throw appError("The resume has no extracted text.", 409);
 
-  const jobs = await Job.find({
-    status: "published",
-    $or: [{ applicationDeadline: null }, { applicationDeadline: { $gt: new Date() } }]
-  }).sort({ createdAt: -1 }).limit(250);
+  const jobs = await Job.find(availableJobFilter()).sort({ createdAt: -1 }).limit(250);
   if (jobs.length === 0) return { recommendations: [], modelVersion: "none", fromCache: false };
 
   const preference = await CandidatePreference.findOne({ userId });

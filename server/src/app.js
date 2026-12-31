@@ -16,6 +16,9 @@ import preferencesRoutes from "./routes/preferencesRoutes.js";
 import savedJobRoutes from "./routes/savedJobRoutes.js";
 import applicationRoutes from "./routes/applicationRoutes.js";
 import recommendationRoutes from "./routes/recommendationRoutes.js";
+import interviewRoutes from "./routes/interviewRoutes.js";
+import interviewAnalyticsRoutes from "./routes/interviewAnalyticsRoutes.js";
+import learningRoadmapRoutes from "./routes/learningRoadmapRoutes.js";
 
 const app = express();
 const clientOrigin = new URL(process.env.CLIENT_URL || "http://localhost:5173").origin;
@@ -26,7 +29,15 @@ app.use(cors({
   credentials: true,
   allowedHeaders: ["Content-Type", "X-CSRF-Protection"]
 }));
-app.use(morgan("dev"));
+app.use(morgan(process.env.NODE_ENV === "production"
+  ? (tokens, req, res) => [
+    tokens.method(req, res),
+    req.path,
+    tokens.status(req, res),
+    tokens.res(req, res, "content-length") || "-",
+    `${tokens["response-time"](req, res)} ms`
+  ].join(" ")
+  : "dev"));
 app.use(express.json({ limit: "1mb" }));
 app.use(cookieParser());
 app.use(csrfProtection);
@@ -42,6 +53,9 @@ app.use("/api/preferences", preferencesRoutes);
 app.use("/api/saved-jobs", savedJobRoutes);
 app.use("/api/applications", applicationRoutes);
 app.use("/api/recommendations", recommendationRoutes);
+app.use("/api/interviews", interviewRoutes);
+app.use("/api/interview-analytics", interviewAnalyticsRoutes);
+app.use("/api/learning-roadmap", learningRoadmapRoutes);
 app.use(notFoundHandler);
 app.use(errorHandler);
 

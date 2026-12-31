@@ -1,8 +1,8 @@
 import axios from "axios";
 
-export async function extractResumePdf(buffer, originalFilename) {
+export async function extractResumeFile(buffer, originalFilename, mimeType) {
   const form = new FormData();
-  form.append("file", new Blob([buffer], { type: "application/pdf" }), originalFilename);
+  form.append("file", new Blob([buffer], { type: mimeType }), originalFilename);
 
   const baseUrl = (process.env.ML_SERVICE_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
   const response = await axios.post(`${baseUrl}/extract-resume`, form, {

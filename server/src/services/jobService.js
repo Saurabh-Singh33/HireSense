@@ -1,6 +1,8 @@
 import mongoose from "mongoose";
 import Job from "../models/Job.js";
 import { clearRecommendationCache } from "./recommendationService.js";
+import { availableJobFilter } from "../utils/jobAvailability.js";
+import { escapeRegex } from "../utils/escapeRegex.js";
 
 function appError(message, statusCode) {
   const error = new Error(message);
@@ -37,21 +39,24 @@ function publicJob(job) {
 export async function searchJobs(query) {
   const page = Math.min(100, Math.max(1, Number(query.page) || 1));
   const limit = Math.min(50, Math.max(1, Number(query.limit) || 12));
-  const filter = {
-    status: "published",
-    $and: [{
-      $or: [
-        { applicationDeadline: null },
-        { applicationDeadline: { $gt: new Date() } }
-      ]
-    }]
-  };
+  const filter = availableJobFilter();
   if (query.search) filter.$text = { $search: String(query.search).slice(0, 200) };
-  if (query.location) filter.location = new RegExp(String(query.location).slice(0, 200), "i");
+  if (query.location) filter.location = new RegExp(escapeRegex(query.location, 200), "i");
   if (query.workArrangement) filter.workArrangement = query.workArrangement;
   if (query.employmentType) filter.employmentType = query.employmentType;
-  if (query.skill) filter.requiredSkills = new RegExp(String(query.skill).slice(0, 80), "i");
+  if (query.skill) filter.requiredSkills = new RegExp(escapeRegex(query.skill, 80), "i");
 
+  const [jobs, total] = await Promise.all([
+    Job.find(filter).sort({ createdAt: -1 }).skip((page - 1) * limit).limit(limit),
+    Job.countDocuments(filter)
+  ]);
+  return { jobs: jobs.map(publicJob), pagination: { page, limit, total, pages: Math.ceil(total / limit) } };
+}
+
+export async function listRecruiterJobs({ userId, query }) {
+  const page = Math.min(100, Math.max(1, Number(query.page) || 1));
+  const limit = Math.min(50, Math.max(1, Number(query.limit) || 12));
+  const filter = { createdBy: userId };
   const [jobs, total] = await Promise.all([
     Job.find(filter).sort({ createdAt: -1 }).skip((page - 1) * limit).limit(limit),
     Job.countDocuments(filter)
@@ -61,13 +66,16 @@ export async function searchJobs(query) {
 
 export async function getJob(jobId) {
   if (!mongoose.isValidObjectId(jobId)) throw appError("Job not found.", 404);
-  const job = await Job.findOne({
-    _id: jobId,
-    status: "published",
-    $or: [{ applicationDeadline: null }, { applicationDeadline: { $gt: new Date() } }]
-  });
+  const job = await Job.findOne({ _id: jobId, ...availableJobFilter() });
   if (!job) throw appError("Job not found.", 404);
   clearRecommendationCache();
+  return publicJob(job);
+}
+
+export async function getRecruiterJob({ userId, jobId }) {
+  if (!mongoose.isValidObjectId(jobId)) throw appError("Job not found.", 404);
+  const job = await Job.findOne({ _id: jobId, createdBy: userId });
+  if (!job) throw appError("Job not found.", 404);
   return publicJob(job);
 }
 

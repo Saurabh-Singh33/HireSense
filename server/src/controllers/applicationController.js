@@ -3,10 +3,11 @@ import { asyncHandler } from "../utils/asyncHandler.js";
 import Application from "../models/Application.js";
 import Job from "../models/Job.js";
 import Resume from "../models/Resume.js";
+import { availableJobFilter } from "../utils/jobAvailability.js";
 
 export const createApplication = asyncHandler(async (req, res) => {
-  const job = await Job.findById(req.body.jobId);
-  if (!job) { const error = new Error("Job not found."); error.statusCode = 404; throw error; }
+  const job = await Job.findOne({ _id: req.body.jobId, ...availableJobFilter() });
+  if (!job) { const error = new Error("Published job not found."); error.statusCode = 404; throw error; }
   if (req.body.resumeId) {
     const resume = await Resume.findOne({ _id: req.body.resumeId, userId: req.user._id });
     if (!resume) { const error = new Error("Resume not found."); error.statusCode = 404; throw error; }
@@ -40,10 +41,21 @@ export const updateApplication = asyncHandler(async (req, res) => {
     const error = new Error("Application not found."); error.statusCode = 404; throw error;
   }
   const application = await Application.findOneAndUpdate(
-    { _id: req.params.applicationId, userId: req.user._id },
+    {
+      _id: req.params.applicationId,
+      userId: req.user._id,
+      status: { $in: ["Saved", "Applied"] }
+    },
     { $set: req.body },
     { new: true, runValidators: true }
   );
-  if (!application) { const error = new Error("Application not found."); error.statusCode = 404; throw error; }
+  if (!application) {
+    const exists = await Application.exists({ _id: req.params.applicationId, userId: req.user._id });
+    const error = new Error(exists
+      ? "Recruiter-managed application status cannot be changed by a candidate."
+      : "Application not found.");
+    error.statusCode = exists ? 403 : 404;
+    throw error;
+  }
   res.status(200).json({ status: "success", data: { application } });
 });

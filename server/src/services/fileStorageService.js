@@ -2,6 +2,7 @@ import { randomUUID } from "node:crypto";
 import { mkdir, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { getResumeFileType } from "../utils/resumeFile.js";
 
 const projectRoot = path.resolve(fileURLToPath(new URL("../../", import.meta.url)));
 const privateDirectory = process.env.RESUME_STORAGE_DIR
@@ -11,7 +12,9 @@ const privateDirectory = process.env.RESUME_STORAGE_DIR
 await mkdir(privateDirectory, { recursive: true });
 
 function safeExtension(filename) {
-  return path.extname(filename).toLowerCase() === ".pdf" ? ".pdf" : ".pdf";
+  const fileType = getResumeFileType(filename);
+  if (!fileType) throw new Error("Unsupported resume file type.");
+  return fileType.extension;
 }
 
 export const fileStorageService = {

@@ -1,13 +1,25 @@
 import { asyncHandler } from "../utils/asyncHandler.js";
-import { createJob, deleteJob, getJob, searchJobs, updateJob } from "../services/jobService.js";
+import {
+  createJob,
+  deleteJob,
+  getJob,
+  getRecruiterJob,
+  listRecruiterJobs,
+  searchJobs,
+  updateJob
+} from "../services/jobService.js";
 
 export const listJobs = asyncHandler(async (req, res) => {
-  const result = await searchJobs(req.query);
+  const result = req.user.role === "recruiter"
+    ? await listRecruiterJobs({ userId: req.user._id, query: req.query })
+    : await searchJobs(req.query);
   res.status(200).json({ status: "success", data: result });
 });
 
 export const jobDetails = asyncHandler(async (req, res) => {
-  const job = await getJob(req.params.jobId);
+  const job = req.user.role === "recruiter"
+    ? await getRecruiterJob({ userId: req.user._id, jobId: req.params.jobId })
+    : await getJob(req.params.jobId);
   res.status(200).json({ status: "success", data: { job } });
 });
 

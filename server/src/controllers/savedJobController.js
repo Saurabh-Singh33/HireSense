@@ -2,12 +2,13 @@ import mongoose from "mongoose";
 import { asyncHandler } from "../utils/asyncHandler.js";
 import SavedJob from "../models/SavedJob.js";
 import Job from "../models/Job.js";
+import { availableJobFilter } from "../utils/jobAvailability.js";
 
 export const saveJob = asyncHandler(async (req, res) => {
   if (!mongoose.isValidObjectId(req.params.jobId)) {
     const error = new Error("Job not found."); error.statusCode = 404; throw error;
   }
-  const job = await Job.findById(req.params.jobId);
+  const job = await Job.findOne({ _id: req.params.jobId, ...availableJobFilter() });
   if (!job) { const error = new Error("Job not found."); error.statusCode = 404; throw error; }
   try {
     await SavedJob.create({ userId: req.user._id, jobId: job._id });
