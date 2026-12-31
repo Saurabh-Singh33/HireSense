@@ -1,0 +1,101 @@
+pair_id,resume_id,job_id,resume_text,job_description,relevance_label,relevance_score,annotation_source,resume_word_count,job_description_word_count,resume_skill_count,required_skill_count,preferred_skill_count,matching_required_skill_count,matching_preferred_skill_count,job_category,resume_category
+SYN-P-SYN-R-02-01-SYN-J-02,SYN-R-02-01,SYN-J-02,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","We seek a fictional Data Scientist with experience in Python, Pandas, Scikit-learn, Statistics.
+Required Skills: Python, Pandas, Scikit-learn, Statistics
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",3,,synthetic_rule_guided,39,32,4,4,2,4,0,Data Scientist,Data Scientist
+SYN-P-SYN-R-02-01-SYN-J-01,SYN-R-02-01,SYN-J-01,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","We seek a fictional Software Engineer with experience in JavaScript, React, Node.js, MongoDB.
+Required Skills: JavaScript, React, Node.js, MongoDB
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",0,,synthetic_rule_guided,39,32,4,4,2,0,0,Software Engineer,Data Scientist
+SYN-P-SYN-R-02-02-SYN-J-02,SYN-R-02-02,SYN-J-02,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","We seek a fictional Data Scientist with experience in Python, Pandas, Scikit-learn, Statistics.
+Required Skills: Python, Pandas, Scikit-learn, Statistics
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",3,,synthetic_rule_guided,39,32,4,4,2,4,0,Data Scientist,Data Scientist
+SYN-P-SYN-R-02-02-SYN-J-03,SYN-R-02-02,SYN-J-03,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","We seek a fictional Cloud Engineer with experience in AWS, Docker, Kubernetes, Linux.
+Required Skills: AWS, Docker, Kubernetes, Linux
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",0,,synthetic_rule_guided,39,32,4,4,2,0,0,Cloud Engineer,Data Scientist
+SYN-P-SYN-R-02-05-SYN-J-02,SYN-R-02-05,SYN-J-02,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","We seek a fictional Data Scientist with experience in Python, Pandas, Scikit-learn, Statistics.
+Required Skills: Python, Pandas, Scikit-learn, Statistics
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",3,,synthetic_rule_guided,39,32,4,4,2,4,0,Data Scientist,Data Scientist
+SYN-P-SYN-R-02-05-SYN-J-01,SYN-R-02-05,SYN-J-01,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","We seek a fictional Software Engineer with experience in JavaScript, React, Node.js, MongoDB.
+Required Skills: JavaScript, React, Node.js, MongoDB
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",0,,synthetic_rule_guided,39,32,4,4,2,0,0,Software Engineer,Data Scientist
+SYN-P-SYN-R-03-03-SYN-J-03,SYN-R-03-03,SYN-J-03,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","We seek a fictional Cloud Engineer with experience in AWS, Docker, Kubernetes, Linux.
+Required Skills: AWS, Docker, Kubernetes, Linux
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",3,,synthetic_rule_guided,39,32,4,4,2,4,0,Cloud Engineer,Cloud Engineer
+SYN-P-SYN-R-03-03-SYN-J-04,SYN-R-03-03,SYN-J-04,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","We seek a fictional Backend Developer with experience in Java, Spring Boot, PostgreSQL, Docker.
+Required Skills: Java, Spring Boot, PostgreSQL, Docker
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",1,,synthetic_rule_guided,39,34,4,4,2,1,0,Backend Developer,Cloud Engineer
+SYN-P-SYN-R-04-02-SYN-J-04,SYN-R-04-02,SYN-J-04,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","We seek a fictional Backend Developer with experience in Java, Spring Boot, PostgreSQL, Docker.
+Required Skills: Java, Spring Boot, PostgreSQL, Docker
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",3,,synthetic_rule_guided,41,34,4,4,2,4,0,Backend Developer,Backend Developer
+SYN-P-SYN-R-04-02-SYN-J-02,SYN-R-04-02,SYN-J-02,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","We seek a fictional Data Scientist with experience in Python, Pandas, Scikit-learn, Statistics.
+Required Skills: Python, Pandas, Scikit-learn, Statistics
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field",0,,synthetic_rule_guided,41,32,4,4,2,0,0,Data Scientist,Backend Developer

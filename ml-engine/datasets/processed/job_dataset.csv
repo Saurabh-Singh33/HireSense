@@ -1,0 +1,36 @@
+job_id,job_title,company_name,job_description,required_skills,preferred_skills,experience_required,education_required,job_category,annotation_source,original_job_description,job_description_clean
+SYN-J-01,Software Engineer,Fictional Company,"We seek a fictional Software Engineer with experience in JavaScript, React, Node.js, MongoDB.
+Required Skills: JavaScript, React, Node.js, MongoDB
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","['JavaScript', 'React', 'Node.js', 'MongoDB']","['Communication', 'Git']",1 years,Bachelor degree,Software Engineer,synthetic_rule_guided,"We seek a fictional Software Engineer with experience in JavaScript, React, Node.js, MongoDB.
+Required Skills: JavaScript, React, Node.js, MongoDB
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","we seek a fictional software engineer with experience in javascript, react, node.js, mongodb. required skills: javascript, react, node.js, mongodb preferred skills: communication, git education: bachelor degree in computer science or related field"
+SYN-J-02,Data Scientist,Fictional Company,"We seek a fictional Data Scientist with experience in Python, Pandas, Scikit-learn, Statistics.
+Required Skills: Python, Pandas, Scikit-learn, Statistics
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","['Python', 'Pandas', 'Scikit-learn', 'Statistics']","['Communication', 'Git']",1 years,Bachelor degree,Data Scientist,synthetic_rule_guided,"We seek a fictional Data Scientist with experience in Python, Pandas, Scikit-learn, Statistics.
+Required Skills: Python, Pandas, Scikit-learn, Statistics
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","we seek a fictional data scientist with experience in python, pandas, scikit-learn, statistics. required skills: python, pandas, scikit-learn, statistics preferred skills: communication, git education: bachelor degree in computer science or related field"
+SYN-J-03,Cloud Engineer,Fictional Company,"We seek a fictional Cloud Engineer with experience in AWS, Docker, Kubernetes, Linux.
+Required Skills: AWS, Docker, Kubernetes, Linux
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","['AWS', 'Docker', 'Kubernetes', 'Linux']","['Communication', 'Git']",1 years,Bachelor degree,Cloud Engineer,synthetic_rule_guided,"We seek a fictional Cloud Engineer with experience in AWS, Docker, Kubernetes, Linux.
+Required Skills: AWS, Docker, Kubernetes, Linux
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","we seek a fictional cloud engineer with experience in aws, docker, kubernetes, linux. required skills: aws, docker, kubernetes, linux preferred skills: communication, git education: bachelor degree in computer science or related field"
+SYN-J-04,Backend Developer,Fictional Company,"We seek a fictional Backend Developer with experience in Java, Spring Boot, PostgreSQL, Docker.
+Required Skills: Java, Spring Boot, PostgreSQL, Docker
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","['Java', 'Spring Boot', 'PostgreSQL', 'Docker']","['Communication', 'Git']",1 years,Bachelor degree,Backend Developer,synthetic_rule_guided,"We seek a fictional Backend Developer with experience in Java, Spring Boot, PostgreSQL, Docker.
+Required Skills: Java, Spring Boot, PostgreSQL, Docker
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","we seek a fictional backend developer with experience in java, spring boot, postgresql, docker. required skills: java, spring boot, postgresql, docker preferred skills: communication, git education: bachelor degree in computer science or related field"
+SYN-J-05,Frontend Developer,Fictional Company,"We seek a fictional Frontend Developer with experience in TypeScript, React, Vue.js, JavaScript.
+Required Skills: TypeScript, React, Vue.js, JavaScript
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","['TypeScript', 'React', 'Vue.js', 'JavaScript']","['Communication', 'Git']",1 years,Bachelor degree,Frontend Developer,synthetic_rule_guided,"We seek a fictional Frontend Developer with experience in TypeScript, React, Vue.js, JavaScript.
+Required Skills: TypeScript, React, Vue.js, JavaScript
+Preferred Skills: Communication, Git
+Education: Bachelor degree in Computer Science or related field","we seek a fictional frontend developer with experience in typescript, react, vue.js, javascript. required skills: typescript, react, vue.js, javascript preferred skills: communication, git education: bachelor degree in computer science or related field"

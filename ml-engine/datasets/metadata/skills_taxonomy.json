@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "source": "HireSense-maintained initial taxonomy; ESCO import can extend it",
+  "categories": {
+    "Programming Languages": {
+      "JavaScript": ["JS", "Java Script"],
+      "Python": ["py"],
+      "Java": ["JVM Java"],
+      "C": [],
+      "C++": ["CPP", "C Plus Plus"],
+      "C#": ["C Sharp", "dotnet"],
+      "Go": ["Golang"],
+      "R": [],
+      "TypeScript": ["TS"]
+    },
+    "Frameworks": {
+      "React": ["ReactJS", "React.js"],
+      "Node.js": ["Node", "NodeJS"],
+      "Express.js": ["Express"],
+      "FastAPI": ["Fast API"],
+      "Django": [],
+      "Spring Boot": ["SpringBoot"],
+      "Angular": ["AngularJS"],
+      "Vue.js": ["Vue", "VueJS"]
+    },
+    "Databases": {
+      "MongoDB": ["Mongo DB", "Mongo"],
+      "PostgreSQL": ["Postgres", "Postgre SQL"],
+      "MySQL": [],
+      "Redis": [],
+      "SQL": ["Structured Query Language"]
+    },
+    "Cloud": {
+      "AWS": ["Amazon Web Services"],
+      "Azure": ["Microsoft Azure"],
+      "Google Cloud": ["GCP", "Google Cloud Platform"],
+      "Docker": [],
+      "Kubernetes": ["K8s"]
+    },
+    "Machine Learning": {
+      "Machine Learning": ["ML"],
+      "Deep Learning": ["DL"],
+      "Natural Language Processing": ["NLP"],
+      "TensorFlow": [],
+      "PyTorch": [],
+      "Scikit-learn": ["sklearn"]
+    },
+    "Data Science": {
+      "Pandas": [],
+      "NumPy": [],
+      "Data Analysis": [],
+      "Data Visualization": [],
+      "Statistics": []
+    },
+    "Tools": {
+      "Git": [],
+      "GitHub": [],
+      "Jira": [],
+      "Postman": [],
+      "Linux": []
+    },
+    "Soft Skills": {
+      "Communication": [],
+      "Leadership": [],
+      "Teamwork": [],
+      "Problem Solving": []
+    }
+  }
+}

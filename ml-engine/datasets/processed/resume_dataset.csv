@@ -1,0 +1,391 @@
+resume_id,resume_text,skills,education,experience,projects,certifications,job_category,experience_years,original_resume_text,resume_text_clean
+SYN-R-01-01,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","['JavaScript', 'React', 'Node.js', 'MongoDB']",Bachelor of Science in Computer Science,2 years,"Fictional projects using JavaScript, React, Node.js",Synthetic training certification,Software Engineer,2,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: software engineer skills: javascript, react, node.js, mongodb education: bachelor of science in computer science experience: 2 years in software engineer work projects: built fictional portfolio projects using javascript, react, node.js certifications: synthetic training certification"
+SYN-R-01-02,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","['JavaScript', 'React', 'Node.js', 'MongoDB']",Bachelor of Science in Computer Science,3 years,"Fictional projects using JavaScript, React, Node.js",Synthetic training certification,Software Engineer,3,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: software engineer skills: javascript, react, node.js, mongodb education: bachelor of science in computer science experience: 3 years in software engineer work projects: built fictional portfolio projects using javascript, react, node.js certifications: synthetic training certification"
+SYN-R-01-03,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","['JavaScript', 'React', 'Node.js', 'MongoDB']",Bachelor of Science in Computer Science,4 years,"Fictional projects using JavaScript, React, Node.js",Synthetic training certification,Software Engineer,4,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: software engineer skills: javascript, react, node.js, mongodb education: bachelor of science in computer science experience: 4 years in software engineer work projects: built fictional portfolio projects using javascript, react, node.js certifications: synthetic training certification"
+SYN-R-01-04,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","['JavaScript', 'React', 'Node.js', 'MongoDB']",Bachelor of Science in Computer Science,5 years,"Fictional projects using JavaScript, React, Node.js",Synthetic training certification,Software Engineer,5,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: software engineer skills: javascript, react, node.js, mongodb education: bachelor of science in computer science experience: 5 years in software engineer work projects: built fictional portfolio projects using javascript, react, node.js certifications: synthetic training certification"
+SYN-R-01-05,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","['JavaScript', 'React', 'Node.js', 'MongoDB']",Bachelor of Science in Computer Science,6 years,"Fictional projects using JavaScript, React, Node.js",Synthetic training certification,Software Engineer,6,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: software engineer skills: javascript, react, node.js, mongodb education: bachelor of science in computer science experience: 6 years in software engineer work projects: built fictional portfolio projects using javascript, react, node.js certifications: synthetic training certification"
+SYN-R-01-06,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","['JavaScript', 'React', 'Node.js', 'MongoDB']",Bachelor of Science in Computer Science,7 years,"Fictional projects using JavaScript, React, Node.js",Synthetic training certification,Software Engineer,7,"Synthetic Candidate Profile
+Target Role: Software Engineer
+Skills: JavaScript, React, Node.js, MongoDB
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in software engineer work
+Projects: Built fictional portfolio projects using JavaScript, React, Node.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: software engineer skills: javascript, react, node.js, mongodb education: bachelor of science in computer science experience: 7 years in software engineer work projects: built fictional portfolio projects using javascript, react, node.js certifications: synthetic training certification"
+SYN-R-02-01,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","['Python', 'Pandas', 'Scikit-learn', 'Statistics']",Bachelor of Science in Computer Science,2 years,"Fictional projects using Python, Pandas, Scikit-learn",Synthetic training certification,Data Scientist,2,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","synthetic candidate profile target role: data scientist skills: python, pandas, scikit-learn, statistics education: bachelor of science in computer science experience: 2 years in data scientist work projects: built fictional portfolio projects using python, pandas, scikit-learn certifications: synthetic training certification"
+SYN-R-02-02,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","['Python', 'Pandas', 'Scikit-learn', 'Statistics']",Bachelor of Science in Computer Science,3 years,"Fictional projects using Python, Pandas, Scikit-learn",Synthetic training certification,Data Scientist,3,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","synthetic candidate profile target role: data scientist skills: python, pandas, scikit-learn, statistics education: bachelor of science in computer science experience: 3 years in data scientist work projects: built fictional portfolio projects using python, pandas, scikit-learn certifications: synthetic training certification"
+SYN-R-02-03,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","['Python', 'Pandas', 'Scikit-learn', 'Statistics']",Bachelor of Science in Computer Science,4 years,"Fictional projects using Python, Pandas, Scikit-learn",Synthetic training certification,Data Scientist,4,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","synthetic candidate profile target role: data scientist skills: python, pandas, scikit-learn, statistics education: bachelor of science in computer science experience: 4 years in data scientist work projects: built fictional portfolio projects using python, pandas, scikit-learn certifications: synthetic training certification"
+SYN-R-02-04,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","['Python', 'Pandas', 'Scikit-learn', 'Statistics']",Bachelor of Science in Computer Science,5 years,"Fictional projects using Python, Pandas, Scikit-learn",Synthetic training certification,Data Scientist,5,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","synthetic candidate profile target role: data scientist skills: python, pandas, scikit-learn, statistics education: bachelor of science in computer science experience: 5 years in data scientist work projects: built fictional portfolio projects using python, pandas, scikit-learn certifications: synthetic training certification"
+SYN-R-02-05,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","['Python', 'Pandas', 'Scikit-learn', 'Statistics']",Bachelor of Science in Computer Science,6 years,"Fictional projects using Python, Pandas, Scikit-learn",Synthetic training certification,Data Scientist,6,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","synthetic candidate profile target role: data scientist skills: python, pandas, scikit-learn, statistics education: bachelor of science in computer science experience: 6 years in data scientist work projects: built fictional portfolio projects using python, pandas, scikit-learn certifications: synthetic training certification"
+SYN-R-02-06,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","['Python', 'Pandas', 'Scikit-learn', 'Statistics']",Bachelor of Science in Computer Science,7 years,"Fictional projects using Python, Pandas, Scikit-learn",Synthetic training certification,Data Scientist,7,"Synthetic Candidate Profile
+Target Role: Data Scientist
+Skills: Python, Pandas, Scikit-learn, Statistics
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in data scientist work
+Projects: Built fictional portfolio projects using Python, Pandas, Scikit-learn
+Certifications: Synthetic training certification","synthetic candidate profile target role: data scientist skills: python, pandas, scikit-learn, statistics education: bachelor of science in computer science experience: 7 years in data scientist work projects: built fictional portfolio projects using python, pandas, scikit-learn certifications: synthetic training certification"
+SYN-R-03-01,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","['AWS', 'Docker', 'Kubernetes', 'Linux']",Bachelor of Science in Computer Science,2 years,"Fictional projects using AWS, Docker, Kubernetes",Synthetic training certification,Cloud Engineer,2,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","synthetic candidate profile target role: cloud engineer skills: aws, docker, kubernetes, linux education: bachelor of science in computer science experience: 2 years in cloud engineer work projects: built fictional portfolio projects using aws, docker, kubernetes certifications: synthetic training certification"
+SYN-R-03-02,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","['AWS', 'Docker', 'Kubernetes', 'Linux']",Bachelor of Science in Computer Science,3 years,"Fictional projects using AWS, Docker, Kubernetes",Synthetic training certification,Cloud Engineer,3,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","synthetic candidate profile target role: cloud engineer skills: aws, docker, kubernetes, linux education: bachelor of science in computer science experience: 3 years in cloud engineer work projects: built fictional portfolio projects using aws, docker, kubernetes certifications: synthetic training certification"
+SYN-R-03-03,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","['AWS', 'Docker', 'Kubernetes', 'Linux']",Bachelor of Science in Computer Science,4 years,"Fictional projects using AWS, Docker, Kubernetes",Synthetic training certification,Cloud Engineer,4,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","synthetic candidate profile target role: cloud engineer skills: aws, docker, kubernetes, linux education: bachelor of science in computer science experience: 4 years in cloud engineer work projects: built fictional portfolio projects using aws, docker, kubernetes certifications: synthetic training certification"
+SYN-R-03-04,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","['AWS', 'Docker', 'Kubernetes', 'Linux']",Bachelor of Science in Computer Science,5 years,"Fictional projects using AWS, Docker, Kubernetes",Synthetic training certification,Cloud Engineer,5,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","synthetic candidate profile target role: cloud engineer skills: aws, docker, kubernetes, linux education: bachelor of science in computer science experience: 5 years in cloud engineer work projects: built fictional portfolio projects using aws, docker, kubernetes certifications: synthetic training certification"
+SYN-R-03-05,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","['AWS', 'Docker', 'Kubernetes', 'Linux']",Bachelor of Science in Computer Science,6 years,"Fictional projects using AWS, Docker, Kubernetes",Synthetic training certification,Cloud Engineer,6,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","synthetic candidate profile target role: cloud engineer skills: aws, docker, kubernetes, linux education: bachelor of science in computer science experience: 6 years in cloud engineer work projects: built fictional portfolio projects using aws, docker, kubernetes certifications: synthetic training certification"
+SYN-R-03-06,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","['AWS', 'Docker', 'Kubernetes', 'Linux']",Bachelor of Science in Computer Science,7 years,"Fictional projects using AWS, Docker, Kubernetes",Synthetic training certification,Cloud Engineer,7,"Synthetic Candidate Profile
+Target Role: Cloud Engineer
+Skills: AWS, Docker, Kubernetes, Linux
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in cloud engineer work
+Projects: Built fictional portfolio projects using AWS, Docker, Kubernetes
+Certifications: Synthetic training certification","synthetic candidate profile target role: cloud engineer skills: aws, docker, kubernetes, linux education: bachelor of science in computer science experience: 7 years in cloud engineer work projects: built fictional portfolio projects using aws, docker, kubernetes certifications: synthetic training certification"
+SYN-R-04-01,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","['Java', 'Spring Boot', 'PostgreSQL', 'Docker']",Bachelor of Science in Computer Science,2 years,"Fictional projects using Java, Spring Boot, PostgreSQL",Synthetic training certification,Backend Developer,2,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","synthetic candidate profile target role: backend developer skills: java, spring boot, postgresql, docker education: bachelor of science in computer science experience: 2 years in backend developer work projects: built fictional portfolio projects using java, spring boot, postgresql certifications: synthetic training certification"
+SYN-R-04-02,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","['Java', 'Spring Boot', 'PostgreSQL', 'Docker']",Bachelor of Science in Computer Science,3 years,"Fictional projects using Java, Spring Boot, PostgreSQL",Synthetic training certification,Backend Developer,3,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","synthetic candidate profile target role: backend developer skills: java, spring boot, postgresql, docker education: bachelor of science in computer science experience: 3 years in backend developer work projects: built fictional portfolio projects using java, spring boot, postgresql certifications: synthetic training certification"
+SYN-R-04-03,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","['Java', 'Spring Boot', 'PostgreSQL', 'Docker']",Bachelor of Science in Computer Science,4 years,"Fictional projects using Java, Spring Boot, PostgreSQL",Synthetic training certification,Backend Developer,4,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","synthetic candidate profile target role: backend developer skills: java, spring boot, postgresql, docker education: bachelor of science in computer science experience: 4 years in backend developer work projects: built fictional portfolio projects using java, spring boot, postgresql certifications: synthetic training certification"
+SYN-R-04-04,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","['Java', 'Spring Boot', 'PostgreSQL', 'Docker']",Bachelor of Science in Computer Science,5 years,"Fictional projects using Java, Spring Boot, PostgreSQL",Synthetic training certification,Backend Developer,5,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","synthetic candidate profile target role: backend developer skills: java, spring boot, postgresql, docker education: bachelor of science in computer science experience: 5 years in backend developer work projects: built fictional portfolio projects using java, spring boot, postgresql certifications: synthetic training certification"
+SYN-R-04-05,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","['Java', 'Spring Boot', 'PostgreSQL', 'Docker']",Bachelor of Science in Computer Science,6 years,"Fictional projects using Java, Spring Boot, PostgreSQL",Synthetic training certification,Backend Developer,6,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","synthetic candidate profile target role: backend developer skills: java, spring boot, postgresql, docker education: bachelor of science in computer science experience: 6 years in backend developer work projects: built fictional portfolio projects using java, spring boot, postgresql certifications: synthetic training certification"
+SYN-R-04-06,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","['Java', 'Spring Boot', 'PostgreSQL', 'Docker']",Bachelor of Science in Computer Science,7 years,"Fictional projects using Java, Spring Boot, PostgreSQL",Synthetic training certification,Backend Developer,7,"Synthetic Candidate Profile
+Target Role: Backend Developer
+Skills: Java, Spring Boot, PostgreSQL, Docker
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in backend developer work
+Projects: Built fictional portfolio projects using Java, Spring Boot, PostgreSQL
+Certifications: Synthetic training certification","synthetic candidate profile target role: backend developer skills: java, spring boot, postgresql, docker education: bachelor of science in computer science experience: 7 years in backend developer work projects: built fictional portfolio projects using java, spring boot, postgresql certifications: synthetic training certification"
+SYN-R-05-01,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","['TypeScript', 'React', 'Vue.js', 'JavaScript']",Bachelor of Science in Computer Science,2 years,"Fictional projects using TypeScript, React, Vue.js",Synthetic training certification,Frontend Developer,2,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 2 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: frontend developer skills: typescript, react, vue.js, javascript education: bachelor of science in computer science experience: 2 years in frontend developer work projects: built fictional portfolio projects using typescript, react, vue.js certifications: synthetic training certification"
+SYN-R-05-02,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","['TypeScript', 'React', 'Vue.js', 'JavaScript']",Bachelor of Science in Computer Science,3 years,"Fictional projects using TypeScript, React, Vue.js",Synthetic training certification,Frontend Developer,3,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 3 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: frontend developer skills: typescript, react, vue.js, javascript education: bachelor of science in computer science experience: 3 years in frontend developer work projects: built fictional portfolio projects using typescript, react, vue.js certifications: synthetic training certification"
+SYN-R-05-03,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","['TypeScript', 'React', 'Vue.js', 'JavaScript']",Bachelor of Science in Computer Science,4 years,"Fictional projects using TypeScript, React, Vue.js",Synthetic training certification,Frontend Developer,4,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 4 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: frontend developer skills: typescript, react, vue.js, javascript education: bachelor of science in computer science experience: 4 years in frontend developer work projects: built fictional portfolio projects using typescript, react, vue.js certifications: synthetic training certification"
+SYN-R-05-04,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","['TypeScript', 'React', 'Vue.js', 'JavaScript']",Bachelor of Science in Computer Science,5 years,"Fictional projects using TypeScript, React, Vue.js",Synthetic training certification,Frontend Developer,5,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 5 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: frontend developer skills: typescript, react, vue.js, javascript education: bachelor of science in computer science experience: 5 years in frontend developer work projects: built fictional portfolio projects using typescript, react, vue.js certifications: synthetic training certification"
+SYN-R-05-05,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","['TypeScript', 'React', 'Vue.js', 'JavaScript']",Bachelor of Science in Computer Science,6 years,"Fictional projects using TypeScript, React, Vue.js",Synthetic training certification,Frontend Developer,6,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 6 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: frontend developer skills: typescript, react, vue.js, javascript education: bachelor of science in computer science experience: 6 years in frontend developer work projects: built fictional portfolio projects using typescript, react, vue.js certifications: synthetic training certification"
+SYN-R-05-06,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","['TypeScript', 'React', 'Vue.js', 'JavaScript']",Bachelor of Science in Computer Science,7 years,"Fictional projects using TypeScript, React, Vue.js",Synthetic training certification,Frontend Developer,7,"Synthetic Candidate Profile
+Target Role: Frontend Developer
+Skills: TypeScript, React, Vue.js, JavaScript
+Education: Bachelor of Science in Computer Science
+Experience: 7 years in frontend developer work
+Projects: Built fictional portfolio projects using TypeScript, React, Vue.js
+Certifications: Synthetic training certification","synthetic candidate profile target role: frontend developer skills: typescript, react, vue.js, javascript education: bachelor of science in computer science experience: 7 years in frontend developer work projects: built fictional portfolio projects using typescript, react, vue.js certifications: synthetic training certification"

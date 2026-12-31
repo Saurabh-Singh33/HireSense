@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-31",
+  "datasets": [
+    {
+      "dataset_name": "HireSense Synthetic Resume/Job Matching Dataset",
+      "source": "Generated locally by ml-engine/scripts/build_matching_dataset.py",
+      "download_url": null,
+      "license": "Generated project data; no third-party personal or copyrighted records",
+      "download_date": null,
+      "status": "synthetic_only",
+      "annotation_source": "synthetic_rule_guided",
+      "original_fields": [
+        "resume_id",
+        "resume_text",
+        "skills",
+        "education",
+        "experience",
+        "projects",
+        "certifications",
+        "job_category",
+        "experience_years"
+      ],
+      "modifications": [
+        "Unicode and whitespace normalization",
+        "Skill alias normalization",
+        "Feature generation",
+        "Relevance labels assigned by documented synthetic rules",
+        "Original and cleaned text retained"
+      ]
+    }
+  ],
+  "external_downloads_pending": [
+    {
+      "dataset_name": "Licensed resume dataset",
+      "manual_step": "Download an approved public/anonymized dataset and record its URL and license here.",
+      "action": "Place source CSV or JSON under datasets/raw/."
+    },
+    {
+      "dataset_name": "Licensed job-description dataset",
+      "manual_step": "Download an approved public job dataset and record its URL and license here.",
+      "action": "Place source CSV or JSON under datasets/raw/."
+    }
+  ]
+}
