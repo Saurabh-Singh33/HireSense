@@ -10,6 +10,7 @@ import healthRoutes from "./routes/healthRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
 import resumeRoutes from "./routes/resumeRoutes.js";
 import analysisRoutes from "./routes/analysisRoutes.js";
+import matchingRoutes from "./routes/matchingRoutes.js";
 
 const app = express();
 const clientOrigin = new URL(process.env.CLIENT_URL || "http://localhost:5173").origin;
@@ -30,6 +31,7 @@ app.use("/api/auth", authRoutes);
 app.use("/api/users", userRoutes);
 app.use("/api/resumes", resumeRoutes);
 app.use("/api/analysis", analysisRoutes);
+app.use("/api/matching", matchingRoutes);
 app.use(notFoundHandler);
 app.use(errorHandler);
 
