@@ -21,7 +21,8 @@ export default function DashboardLayout({ children }) {
   const roleLabel = isRecruiter ? "Recruiter" : "Candidate";
   const navigation = [
     { to: dashboardPath, label: "Overview", Icon: LayoutDashboard, end: true },
-    { to: "/profile", label: "My profile", Icon: UserRound }
+    { to: "/profile", label: "My profile", Icon: UserRound },
+    ...(!isRecruiter ? [{ to: "/candidate/resumes", label: "My resumes", Icon: FileText, end: false }] : [])
   ];
 
   async function handleLogout() {
@@ -59,11 +60,13 @@ export default function DashboardLayout({ children }) {
                 {label}
               </NavLink>
             ))}
-            <div className="flex cursor-not-allowed items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-[#a3a197]" aria-disabled="true">
-              {isRecruiter ? <UsersRound size={17} /> : <FileText size={17} />}
-              {isRecruiter ? "Talent pipeline" : "Resume insights"}
-              <span className="ml-auto text-[0.6rem] uppercase tracking-wide">Soon</span>
-            </div>
+            {isRecruiter && (
+              <div className="flex cursor-not-allowed items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-[#a3a197]" aria-disabled="true">
+                <UsersRound size={17} />
+                Talent pipeline
+                <span className="ml-auto text-[0.6rem] uppercase tracking-wide">Soon</span>
+              </div>
+            )}
           </nav>
         </div>
         <div className="mt-auto border-t border-[#eeede7] pt-5">

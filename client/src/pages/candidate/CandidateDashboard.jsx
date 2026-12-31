@@ -15,7 +15,7 @@ export default function CandidateDashboard() {
             Welcome, {user.name.split(/\s+/)[0]}.
           </h1>
           <p className="mt-2 max-w-xl text-sm leading-6 text-[#77776e]">
-            Your space for the next step in your career. Your account is ready; resume insights are not enabled yet.
+            Your space for the next step in your career. Upload a resume or review the documents in your private workspace.
           </p>
         </div>
         <span className="rounded-full border border-[#dfe4da] bg-[#eef1eb] px-3 py-1.5 text-xs font-medium capitalize text-[#5c6e53]">
@@ -31,8 +31,11 @@ export default function CandidateDashboard() {
             </div>
             <h2 className="mt-5 text-xl font-semibold tracking-[-0.03em] text-[#30312b]">A thoughtful workspace, ready when you are</h2>
             <p className="mt-2 max-w-lg text-sm leading-6 text-[#77776e]">
-              Resume upload and analysis will be introduced in a later phase. For now, you can review your account details and keep this workspace ready.
+                Upload a PDF resume to extract and review basic resume information in your private workspace.
             </p>
+            <Link to="/candidate/resumes/upload" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#596c50] hover:underline">
+              Upload or manage resumes <ArrowUpRight size={15} />
+            </Link>
           </div>
           <div className="border-l border-[#e8e6df] pl-0 md:pl-8">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#929187]">Your account</p>

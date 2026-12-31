@@ -6,6 +6,9 @@ import Login from "../pages/auth/Login.jsx";
 import Register from "../pages/auth/Register.jsx";
 import Profile from "../pages/profile/Profile.jsx";
 import RecruiterDashboard from "../pages/recruiter/RecruiterDashboard.jsx";
+import ResumeUpload from "../pages/candidate/ResumeUpload.jsx";
+import MyResumes from "../pages/candidate/MyResumes.jsx";
+import ResumeDetails from "../pages/candidate/ResumeDetails.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import PublicRoute from "./PublicRoute.jsx";
 
@@ -28,6 +31,9 @@ export default function AppRoutes() {
       </Route>
       <Route element={<ProtectedRoute allowedRoles={["candidate"]} />}>
         <Route path="/candidate/dashboard" element={<CandidateDashboard />} />
+        <Route path="/candidate/resumes" element={<MyResumes />} />
+        <Route path="/candidate/resumes/upload" element={<ResumeUpload />} />
+        <Route path="/candidate/resumes/:id" element={<ResumeDetails />} />
       </Route>
       <Route element={<ProtectedRoute allowedRoles={["recruiter"]} />}>
         <Route path="/recruiter/dashboard" element={<RecruiterDashboard />} />
