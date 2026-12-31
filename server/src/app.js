@@ -11,6 +11,11 @@ import userRoutes from "./routes/userRoutes.js";
 import resumeRoutes from "./routes/resumeRoutes.js";
 import analysisRoutes from "./routes/analysisRoutes.js";
 import matchingRoutes from "./routes/matchingRoutes.js";
+import jobRoutes from "./routes/jobRoutes.js";
+import preferencesRoutes from "./routes/preferencesRoutes.js";
+import savedJobRoutes from "./routes/savedJobRoutes.js";
+import applicationRoutes from "./routes/applicationRoutes.js";
+import recommendationRoutes from "./routes/recommendationRoutes.js";
 
 const app = express();
 const clientOrigin = new URL(process.env.CLIENT_URL || "http://localhost:5173").origin;
@@ -32,6 +37,11 @@ app.use("/api/users", userRoutes);
 app.use("/api/resumes", resumeRoutes);
 app.use("/api/analysis", analysisRoutes);
 app.use("/api/matching", matchingRoutes);
+app.use("/api/jobs", jobRoutes);
+app.use("/api/preferences", preferencesRoutes);
+app.use("/api/saved-jobs", savedJobRoutes);
+app.use("/api/applications", applicationRoutes);
+app.use("/api/recommendations", recommendationRoutes);
 app.use(notFoundHandler);
 app.use(errorHandler);
 
