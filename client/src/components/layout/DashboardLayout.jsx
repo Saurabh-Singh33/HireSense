@@ -1,6 +1,7 @@
 import {
   ArrowRightFromLine,
   BriefcaseBusiness,
+  ChartNoAxesCombined,
   CircleUserRound,
   FileText,
   LayoutDashboard,
@@ -22,7 +23,15 @@ export default function DashboardLayout({ children }) {
   const navigation = [
     { to: dashboardPath, label: "Overview", Icon: LayoutDashboard, end: true },
     { to: "/profile", label: "My profile", Icon: UserRound },
-    ...(!isRecruiter ? [{ to: "/candidate/resumes", label: "My resumes", Icon: FileText, end: false }] : [])
+    ...(!isRecruiter ? [
+      { to: "/candidate/resumes", label: "My resumes", Icon: FileText, end: false },
+      { to: "/candidate/resumes/analysis", label: "Resume analysis", Icon: ChartNoAxesCombined, end: true },
+      { to: "/candidate/recommendations", label: "Recommendations", Icon: BriefcaseBusiness, end: true },
+      { to: "/candidate/jobs", label: "Browse jobs", Icon: BriefcaseBusiness, end: true },
+      { to: "/candidate/tracking", label: "Saved & applications", Icon: FileText, end: true }
+    ] : [
+      { to: "/recruiter/jobs", label: "Job listings", Icon: BriefcaseBusiness, end: true }
+    ])
   ];
 
   async function handleLogout() {

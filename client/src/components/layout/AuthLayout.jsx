@@ -17,17 +17,21 @@ export default function AuthLayout({ children, eyebrow, title, description }) {
         <p className="text-xs text-[#96958b]">© {new Date().getFullYear()} HireSense</p>
       </main>
 
-      <aside className="relative hidden min-h-screen overflow-hidden bg-[#e9ede5] px-12 py-12 lg:flex lg:flex-col lg:justify-between xl:px-16">
-        <div className="absolute -right-28 top-24 size-[27rem] rounded-full border border-[#cdd5c6]" />
-        <div className="absolute -right-12 top-40 size-[23rem] rounded-full border border-[#d6ddd0]" />
+      <aside className="relative hidden min-h-screen overflow-hidden bg-[#e9ede5] px-12 py-12 lg:flex lg:flex-col xl:px-16">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_82%_38%,rgba(255,255,255,0.72),transparent_23%),radial-gradient(circle_at_100%_100%,rgba(197,207,189,0.68),transparent_34%)]" />
+        <div className="absolute -right-36 top-28 size-[31rem] rounded-full border border-[#cbd5c3]" />
+        <div className="absolute -right-16 top-44 size-[24rem] rounded-full border border-[#d6ddd0]" />
+        <div className="absolute right-[5.5rem] top-[11.5rem] size-3 rounded-full border-[5px] border-white/80 bg-[#7d8e72] shadow-[0_0_0_1px_rgba(117,134,106,0.12)]" />
+        <div className="absolute right-0 top-[38%] h-px w-[22%] bg-gradient-to-l from-[#c4cebc] to-transparent" />
+        <div className="absolute bottom-0 left-0 h-32 w-full bg-gradient-to-t from-[#dfe5da]/80 to-transparent" />
         <div className="relative flex items-center justify-between">
           <BrandMark compact />
           <span className="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[#6f8065]">Thoughtful hiring</span>
         </div>
-        <div className="relative max-w-xl py-12">
+        <div className="relative my-auto max-w-[34rem] py-10">
           <div className="mb-7 h-px w-12 bg-[#75866a]" />
           <p className="text-sm font-medium text-[#68775f]">{eyebrow === "A considered start" ? "A more human hiring workspace" : "A clearer view of talent"}</p>
-          <p className="mt-5 font-serif text-[2.7rem] leading-[1.16] tracking-[-0.04em] text-[#30342b] xl:text-[3.4rem]">
+          <p className="mt-5 max-w-[32rem] font-serif text-[2.7rem] leading-[1.12] tracking-[-0.045em] text-[#30342b] xl:text-[3.55rem]">
             “Make room for the person behind the experience.”
           </p>
           <div className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-[#65755c]">
@@ -35,9 +39,20 @@ export default function AuthLayout({ children, eyebrow, title, description }) {
             <ArrowUpRight size={16} />
           </div>
         </div>
-        <p className="relative max-w-sm text-xs leading-5 text-[#777d70]">
-          Built for candidates and recruiters. Designed to make the next step feel a little clearer.
-        </p>
+        <div className="relative grid grid-cols-3 border-t border-[#ccd4c6]/80 pt-5">
+          <div className="pr-4">
+            <p className="text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-[#89947f]">01</p>
+            <p className="mt-1.5 text-xs leading-5 text-[#666e60]">Clearer role fit</p>
+          </div>
+          <div className="border-l border-[#ccd4c6]/80 px-4">
+            <p className="text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-[#89947f]">02</p>
+            <p className="mt-1.5 text-xs leading-5 text-[#666e60]">Thoughtful matching</p>
+          </div>
+          <div className="border-l border-[#ccd4c6]/80 px-4">
+            <p className="text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-[#89947f]">03</p>
+            <p className="mt-1.5 text-xs leading-5 text-[#666e60]">A more human next step</p>
+          </div>
+        </div>
       </aside>
     </div>
   );
