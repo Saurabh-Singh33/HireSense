@@ -1,0 +1,2 @@
+# Optional tooling for downloading public datasets; not needed by the running services.
+kagglehub>=0.3,<1.0

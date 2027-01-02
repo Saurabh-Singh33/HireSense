@@ -1,8 +1,9 @@
 {
   "model_version": "phase5-logistic-tfidf-v1",
-  "trained_at": "2026-12-31T13:30:00.136538+00:00",
+  "trained_at": "2026-12-31T17:06:47.023000+00:00",
   "dataset_version": "phase4-synthetic-v1",
   "annotation_source": "synthetic_rule_guided",
+  "scikit_learn_version": "1.9.1",
   "training_records": 42,
   "validation_records": 8,
   "test_records": 10,

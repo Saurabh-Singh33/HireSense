@@ -27,14 +27,51 @@
         "Relevance labels assigned by documented synthetic rules",
         "Original and cleaned text retained"
       ]
+    },
+    {
+      "dataset_name": "Resume Dataset",
+      "source": "Kaggle dataset owner snehaanbhawal; dataset page states resumes were scraped from LiveCareer",
+      "dataset_identifier": "snehaanbhawal/resume-dataset",
+      "download_url": "https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset",
+      "license": "CC0: Public Domain (as listed on the Kaggle dataset page)",
+      "dataset_version": "1",
+      "download_date": "2026-12-31",
+      "status": "downloaded_classification_preparation_only",
+      "annotation_source": "Kaggle-provided occupational category; not a verified applicant label",
+      "source_files": {
+        "csv": "raw/kaggle_resumes/Resume/Resume.csv",
+        "pdf_count": 2484,
+        "pdf_directory": "raw/kaggle_resumes/data/data/",
+        "csv_sha256": "816a7cd985a9a41e3ce1d8e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d"
+      },
+      "records_before_cleaning": 2484,
+      "records_after_cleaning": 2481,
+      "duplicate_resume_text_rows_removed": 2,
+      "empty_resume_texts_after_html_fallback": 1,
+      "category_count_after_cleaning": 24,
+      "quality_report": "metadata/kaggle_resume_quality.json",
+      "split_records": {
+        "train": 1736,
+        "validation": 372,
+        "test": 373
+      },
+      "original_fields": ["ID", "Resume_str", "Resume_html", "Category"],
+      "modifications": [
+        "Original downloaded files retained unchanged and excluded from Git",
+        "Resume_str preferred, with HTML text used only as a fallback",
+        "HTML entities and tags decoded/removed and whitespace normalized",
+        "Empty resumes, short records, duplicate text, and category conflicts reported",
+        "Existing HireSense skill taxonomy used for exploratory skill extraction",
+        "Separate reproducible stratified category-classification splits generated"
+      ],
+      "limitations": [
+        "Dataset page says resumes were scraped from LiveCareer; the records are not verified real applicant submissions",
+        "Occupational categories are source-provided labels and may contain source, selection, and representation biases",
+        "No verified resume-job relevance labels are provided; this source is not training data for matching"
+      ]
     }
   ],
   "external_downloads_pending": [
-    {
-      "dataset_name": "Licensed resume dataset",
-      "manual_step": "Download an approved public/anonymized dataset and record its URL and license here.",
-      "action": "Place source CSV or JSON under datasets/raw/."
-    },
     {
       "dataset_name": "Licensed job-description dataset",
       "manual_step": "Download an approved public job dataset and record its URL and license here.",

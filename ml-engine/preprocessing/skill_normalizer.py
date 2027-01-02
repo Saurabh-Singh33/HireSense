@@ -45,7 +45,7 @@ class SkillNormalizer:
     def extract(self, text: str) -> list[str]:
         if not text:
             return []
-        low = f" {text.lower()} "
+        low = f" {text.lower().strip('.,;:!? ')} "
         found = []
         for alias, canonical in self.aliases.items():
             if len(alias) < 2:

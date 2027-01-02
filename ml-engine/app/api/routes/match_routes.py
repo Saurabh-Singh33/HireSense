@@ -1,5 +1,6 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Header, HTTPException
 
+from app.api.security import require_internal_service_key
 from app.schemas.match_schema import MatchRequest, MatchResponse
 from inference.predictor import MatchPredictor
 
@@ -18,7 +19,11 @@ def get_predictor() -> MatchPredictor:
 
 
 @router.post("/analyze-match", response_model=MatchResponse)
-async def analyze_match(request: MatchRequest) -> MatchResponse:
+async def analyze_match(
+    request: MatchRequest,
+    x_internal_service_key: str | None = Header(default=None, alias="X-Internal-Service-Key"),
+) -> MatchResponse:
+    require_internal_service_key(x_internal_service_key)
     try:
         result = get_predictor().predict(request.resume_text, request.job_description)
         return MatchResponse(**result)

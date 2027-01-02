@@ -15,6 +15,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score, precision_score, recall_score
+import sklearn
 
 from .train_config import TrainingConfig
 
@@ -157,6 +158,7 @@ def main() -> None:
         "trained_at": datetime.now(timezone.utc).isoformat(),
         "dataset_version": "phase4-synthetic-v1",
         "annotation_source": "synthetic_rule_guided",
+        "scikit_learn_version": sklearn.__version__,
         "training_records": len(train),
         "validation_records": len(validation),
         "test_records": len(test),

@@ -29,7 +29,7 @@ def extract_pdf_text(file_bytes: bytes) -> tuple[str, int]:
             text_parts.append(page.get_text("text"))
         text = "\n".join(text_parts).strip()
         if not text:
-            raise ValueError("No readable text was found. Scanned or image-only PDFs are not supported.")
+            raise ValueError("No readable text was found.")
         return text, document.page_count
     finally:
         document.close()
